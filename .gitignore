@@ -1,0 +1,19 @@
+# Terraform directories and state
+**/.terraform/*
+*.tfstate
+*.tfstate.*
+*.tfplan
+
+# Local overrides and crash logs
+crash.log
+crash.*.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Secret variable files (keep non-secret terraform.tfvars tracked if desired)
+*.secret.tfvars
+
+# OS / editor noise
+.DS_Store
