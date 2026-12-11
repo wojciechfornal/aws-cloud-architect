@@ -11,4 +11,4 @@
 - Configure Routing
 
 
-![[stage-01.drawio.png]]
+![Stage 01 network diagram](stage-01/stage-01.drawio.png)

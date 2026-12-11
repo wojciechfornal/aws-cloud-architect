@@ -1,4 +1,4 @@
-[← Back to main README](aws/README.md)
+[← Back to main README](../../README.md)
 
 # Bootstrap
 
@@ -96,4 +96,4 @@ aws s3api put-bucket-encryption \
   --profile $AWS_PROFILE
 ```
 
-Bucket name(s) from here will be used in configuring Terraform backend. See [main README](aws/README.md).
+Bucket name(s) from here will be used in configuring Terraform backend. See [main README](../../README.md).
