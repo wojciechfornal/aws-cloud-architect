@@ -9,7 +9,7 @@ into a couple of stages.
 - ⏳ Stage 02: Configure VPC Peering and DNS Connectivity
 - ☐ Stage 03: Troubleshoot Network Connectivity Issues
 - ☐ Stage 04: Creating and Managing Multiple AWS Accounts using AWS Organizations
-...
+- ☐ ...
 
 # Prerequisites
 
