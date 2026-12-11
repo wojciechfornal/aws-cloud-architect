@@ -3,6 +3,14 @@
 This project is about creating AWS multi-account infrastructure for a fictional company. Implementation is divided
 into a couple of stages.
 
+## Stages
+
+- ✅ Stage 01: Build the Network
+- ⏳ Stage 02: Configure VPC Peering and DNS Connectivity
+- ☐ Stage 03: Troubleshoot Network Connectivity Issues
+- ☐ Stage 04: Creating and Managing Multiple AWS Accounts using AWS Organizations
+...
+
 # Prerequisites
 
 - **AWS accounts**. I am using **AWS Organizations** (which isolates environments like `sandbox-a1`, `sandbox-a2`,  `development`, `staging`, and `production` into separate AWS accounts) and **AWS IAM Identity Center (SSO)** with separate profiles per account and privilege level.

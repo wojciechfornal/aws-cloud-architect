@@ -1,4 +1,10 @@
-# Build the Network
+# Stage 01: Build the Network
+
+## Prerequisites
+
+- AWS Account
+- AWS Management Console
+- AWS VPC Service
 
 ## Objectives
 
@@ -10,5 +16,6 @@
 - Configure a VPC Endpoint for private connection to S3
 - Configure Routing
 
+## Target Architecture
 
-![Stage 01 network diagram](stage-01/stage-01.drawio.png)
+![Stage 01 network diagram](stage-01/stage-01-vpc-peering.drawio.png)

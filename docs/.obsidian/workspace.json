@@ -190,8 +190,10 @@
   "active": "091ba1f1f5451883",
   "lastOpenFiles": [
     "stages/Stage 02.md",
-    "stages/stage-02",
     "stages/Stage 01.md",
+    "stages/stage-01/stage-01-vpc-peering.drawio.png",
+    "stages/stage-01/stage-01-vpc-peering.drawio",
+    "stages/stage-02",
     "stages/stage-01/stage-01.drawio.png"
   ]
 }
